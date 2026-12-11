@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="touch_bg">#FF16171A</color>
+    <color name="touch_surface">#FF212327</color>
+    <color name="touch_surface_alt">#FF2B2E33</color>
+    <color name="touch_border">#FF3A3E45</color>
+    <color name="touch_text_primary">#FFE8EAED</color>
+    <color name="touch_text_secondary">#FF9BA1A8</color>
+</resources>
